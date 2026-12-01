@@ -1,17 +1,29 @@
-@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;600;700;800&display=swap');
-
 :root {
-  --bg-gradient: linear-gradient(135deg, #fef6e4 0%, #f3e8ee 50%, #e8f0fe 100%);
-  --panel-bg: rgba(255, 255, 255, 0.85);
-  --panel-border: #8bd3dd;
-  --text-main: #001858;
-  --text-muted: #656d78;
-  --accent-pink: #f582ae;
-  --accent-blue: #00ebc7;
-  --accent-yellow: #ffd803;
-  --shadow-soft: 0 8px 24px rgba(0, 24, 88, 0.08);
-  --shadow-inset: inset 0 2px 6px rgba(0, 0, 0, 0.05);
-  --border-radius: 20px;
+  /* Palette extracted directly from warm indie storybook stationery */
+  --paper-canvas: #ede6d8;
+  --paper-cream: #fbf8ee;
+  --paper-card: #fffdf6;
+  --paper-border: #e5dcc8;
+
+  --dusty-blue: #92b9d1;
+  --dusty-blue-deep: #7ca5be;
+  --dusty-blue-soft: #d9e8f1;
+
+  --cherry-red: #a52b31;
+  --cherry-red-soft: #d87b80;
+  --butter-yellow: #ebc66c;
+  --warm-gold: #d6b680;
+
+  --ink: #3b312b;
+  --ink-muted: #7d7066;
+  --ink-soft: #a4978b;
+
+  --shadow-card: 0 4px 14px rgba(59, 49, 43, 0.08);
+  --shadow-sheet: 0 14px 36px rgba(59, 49, 43, 0.1);
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-hand: 'Gaegu', 'Mali', cursive;
+  --font-body: 'Mali', system-ui, sans-serif;
 }
 
 * {
@@ -21,23 +33,26 @@
 }
 
 body {
-  font-family: 'Nunito', system-ui, sans-serif;
-  background: var(--bg-gradient);
-  color: var(--text-main);
+  font-family: var(--font-body);
+  background-color: var(--paper-canvas);
+  /* Subtle warm linen dot texture */
+  background-image: radial-gradient(rgba(59, 49, 43, 0.06) 1px, transparent 1px);
+  background-size: 18px 18px;
+  color: var(--ink);
   min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: flex-start;
-  padding: 24px 16px;
+  padding: 28px 16px 40px;
   -webkit-font-smoothing: antialiased;
 }
 
 #root {
   width: 100%;
-  max-width: 960px;
+  max-width: 900px;
 }
 
-h1, h2, h3, h4 {
-  font-family: 'Fredoka', 'Nunito', cursive, sans-serif;
-  color: var(--text-main);
+h1, h2, h3 {
+  color: var(--ink);
+  font-weight: 700;
 }
